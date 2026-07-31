@@ -1,7 +1,7 @@
 # Learning SHAP with the UCI Heart Disease Dataset
 
 <p align="center">
-  <img src="figures/readme_overview.png" alt="Overview of the explainable AI heart disease project" width="100%">
+  <img src="figures/workflow.png" alt="Overview of the explainable AI heart disease project" width="100%">
 </p>
 
 
