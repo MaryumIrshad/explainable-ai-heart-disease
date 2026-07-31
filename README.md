@@ -1,5 +1,11 @@
 # Learning SHAP with the UCI Heart Disease Dataset
 
+<p align="center">
+  <img src="figures/readme_overview.png" alt="Overview of the explainable AI heart disease project" width="100%">
+</p>
+
+
+
 I created this project as a practical way to explore the ideas presented in the NeurIPS paper:
 
 > Lundberg, S. M. and Lee, S.-I.  
