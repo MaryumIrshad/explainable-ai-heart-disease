@@ -20,13 +20,13 @@ Complex models such as Random Forests, XGBoost, and neural networks can make use
 
 SHAP explains a prediction using an additive model:
 
-$$
-\text{prediction}
-=
-\text{baseline}
-+
-\text{feature contributions}
-$$
+
+  ```math
+  \text{prediction}
+  =
+  \text{baseline}
+  +
+  \text{feature contributions}
 
 Each feature receives a SHAP value.
 
