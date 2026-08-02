@@ -20,13 +20,7 @@ Complex models such as Random Forests, XGBoost, and neural networks can make use
 
 SHAP explains a prediction using an additive model:
 
-
-  ```math
-  \text{prediction}
-  =
-  \text{baseline}
-  +
-  \text{feature contributions}
+> **prediction = baseline + feature contributions**
 
 Each feature receives a SHAP value.
 
@@ -119,3 +113,4 @@ These statements describe the behavior of the trained model. They should not be 
 ├── README.md
 ├── requirements.txt
 └── figures/
+```
